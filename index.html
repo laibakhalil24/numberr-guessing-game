@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🎯 Number Master Pro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game-container">
+    <header>
+      <div class="header-top">
+        <h1>🎯 Number Master</h1>
+        <button id="themeToggle">🌙</button>
+      </div>
+      <p id="rangeText">Guess a number between <span>1 - 100</span></p>
+    </header>
+
+    <!-- Timer -->
+    <div class="timer">⏰ Time: <span id="time">60</span>s</div>
+
+    <!-- Difficulty -->
+    <div class="difficulty">
+      <button class="diff-btn active" data-min="1" data-max="50" data-time="90">Easy</button>
+      <button class="diff-btn" data-min="1" data-max="100" data-time="60">Normal</button>
+      <button class="diff-btn" data-min="1" data-max="200" data-time="45">Hard</button>
+    </div>
+
+    <!-- Stats -->
+    <div class="stats">
+      <div class="stat-box"><span>🏆 Score</span><h2 id="score">100</h2></div>
+      <div class="stat-box"><span>🔢 Attempts</span><h2 id="attempts">0</h2></div>
+      <div class="stat-box"><span>👑 Best</span><h2 id="highScore">0</h2></div>
+    </div>
+
+    <!-- Game Area -->
+    <div class="game-area">
+      <input type="number" id="guessInput" placeholder="Enter number..." min="1">
+      <button id="guessBtn">Guess</button>
+    </div>
+
+    <div id="message" class="message">💡 Start guessing...</div>
+    <button id="restartBtn" class="restart-btn">🔄 New Game</button>
+
+    <!-- Leaderboard -->
+    <div class="leaderboard">
+      <h3>🏅 Leaderboard</h3>
+      <ol id="leaderboardList"></ol>
+    </div>
+  </div>
+
+  <canvas id="confetti"></canvas>
+  <audio id="winSound" src="https://www.soundjay.com/buttons/sounds/button-4.mp3"></audio>
+  <audio id="loseSound" src="https://www.soundjay.com/buttons/sounds/button-10.mp3"></audio>
+  <audio id="tickSound" src="https://www.soundjay.com/misc/sounds/bell-ringing-05.mp3"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
